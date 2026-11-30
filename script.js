@@ -18,6 +18,8 @@
         event.preventDefault();
 
         const nomeDigitado = nome.value.trim();
+
+        
    for(let i = 0; i < alunosListas.length;i++){
     if(alunosListas[i].nome === nomeDigitado && alunosListas[i].turma === turma.value){
       alerta.textContent = "Esse aluno ja Pertence a essa turma"
